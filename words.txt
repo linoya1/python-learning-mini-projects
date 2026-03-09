@@ -1,0 +1,8 @@
+cat
+dog
+apple
+banana
+python
+computer
+keyboard
+science
